@@ -1,0 +1,32 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.parent{
+    background-color: rgb(88, 21, 21);
+    width: 75%;
+    min-height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.child{
+    width: 30%;
+
+}
+img{
+    width: 100%;
+}
+
+@media(max-width:500px){
+    .parent{
+        flex-direction: column;
+        min-height: 600px;
+    }
+    .child{
+        width: 80%;
+    }
+
+}

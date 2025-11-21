@@ -1,0 +1,23 @@
+
+.grid-container{
+
+    width: 75%;
+    height: 400px;
+    background-image: radial-gradient( circle 921px at 94.2% 47.5%,  rgba(243,31,115,1) 0%, rgba(240,117,117,1) 42.8%, rgba(240,117,117,1) 71.5%, rgba(243,31,115,1) 82.8%, rgba(255,175,2,1) 97.6% );
+    /* background-color: rgb(202, 128, 176); */
+    border: 1px solid black;
+     display: grid;
+     grid-template-columns: 1fr 1fr 1fr;
+     grid-template-rows: 1fr 1fr 1fr;
+     grid-column-gap: 100px;
+     grid-row-gap: 50px;
+     /* gap: 5px; */
+     padding: 50px;
+    
+}
+
+.grid-item{
+    background-image: radial-gradient( circle farthest-corner at 9.8% 19.4%,  rgba(223,75,75,1) 11.6%, rgba(20,12,12,1) 90.5% );
+    /* background-color: rgb(158, 35, 158); */
+    border: 1px solid rgb(224, 137, 208);
+}

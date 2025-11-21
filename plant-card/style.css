@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(168, 199, 121);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+
+    width: 70%;
+    height: 50%;
+    background-color: aliceblue;
+    border: 1px solid black;
+
+}
+
+.card-header{
+    
+    
+    border-bottom: 2px solid rgb(124, 122, 122);
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+}

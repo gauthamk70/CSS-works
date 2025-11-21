@@ -1,0 +1,10 @@
+.box{
+    width: 300px;
+    min-height: 200px;
+    background-color: aquamarine;
+    border: 2px solid blueviolet;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+}

@@ -1,0 +1,27 @@
+.text-bg-plum{
+    background-color: plum;
+}
+
+.text-bg-peach{
+    background-color: rgb(222, 56, 111);
+}
+
+.text-bg-gray{
+    background-color: rgb(141, 139, 139);
+}
+
+.text-bg-cyan{
+    background-color: rgb(110, 250, 250);
+}
+
+.text-green{
+    color: greenyellow;
+}
+
+.text-purple{
+    color: rgb(115, 3, 115)
+}
+
+.text-center{
+    text-align: center;
+}

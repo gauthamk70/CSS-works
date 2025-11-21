@@ -1,0 +1,43 @@
+.section-1{
+    width: 80%;
+    background-color: rgb(226, 190, 29);
+    border: 2px greenyellow solid;
+    border-radius: 50px;
+    min-height: 300px;
+}
+
+.section-2{
+    width: 80%;
+    background-color: rgb(55, 55, 232);
+    border: 2px greenyellow solid;
+    border-radius: 50px;
+    min-height: 300px;
+
+}
+
+.item-1{
+    width: 90%;
+    background-color: green;
+    border: 2px solid blueviolet;
+    border-radius: 30px;
+    text-align: right;
+    color: rgb(95, 43, 5);
+}
+
+.item-2{
+    width: 50%;
+    background-color: rgb(97, 25, 121);
+    border: 2px solid blueviolet;
+    border-radius: 30px;
+    text-align: center;
+    color: rgb(69, 34, 8);
+}
+
+.item-3{
+    width: 25%;
+    background-color: rgb(242, 106, 137);
+    border: 2px solid blueviolet;
+    border-radius: 30px;
+    text-align: left;
+    color: rgb(68, 35, 11);
+}

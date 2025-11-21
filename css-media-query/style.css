@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(0, 0, 0);
+    color: aquamarine;
+}
+h3{
+    /* visibility: hidden; */
+    display: none;
+}
+
+@media (max-width:500px){
+    h1{ 
+        /* visibility: hidden; */
+        display: none;
+        color: chartreuse;
+        text-decoration:underline;
+        text-align: center;
+    }
+    
+    h3{
+        /* visibility: visible; */
+        display: block;
+    }
+}

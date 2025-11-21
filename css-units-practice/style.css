@@ -1,0 +1,23 @@
+.container{
+    background-color: #5cc9e5;
+    width: 60%;
+    min-height: 400px;
+}
+
+.vp-box{
+    background-color:#334a51 ;
+    width: 50vw;
+    height: 100px;
+}
+
+.px-box{
+    background-color:#96afb8 ;
+    width: 400px;
+    height: 100px;
+}
+
+.pc-box{
+    background-color:#d2aee6 ;
+    width: 50%;
+    height: 100px;
+}

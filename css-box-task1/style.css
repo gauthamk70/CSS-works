@@ -1,0 +1,25 @@
+.lb{
+    width: 200px;
+    height: 100px;
+    background-color: cadetblue;
+    border: 2px solid black;
+
+}
+
+.cb{
+    width: 200px;
+    height: 100px;
+    background-color: cadetblue;
+     border: 2px solid black;
+     margin-left: 40%;
+     margin-top: 200px;
+}
+
+.rb{
+    width: 200px;
+    height: 100px;
+    background-color: cadetblue;
+     border: 2px solid black;
+     margin-left: 85%;
+     margin-top: 200px;
+}

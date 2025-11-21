@@ -1,0 +1,31 @@
+.card{
+    width: 300px;
+    min-height: 300px;
+    background-color: bisque;
+    border: 5px solid saddlebrown;
+    border-radius: 5px;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+    box-shadow: 5px 5px 10px rgb(96, 28, 28);
+}
+
+.card-image{
+    width: 100%;
+    height: 280px;
+    border-radius: 100% 0% 100% 0% / 50% 49% 51% 50% ;
+}
+
+.card-heading{
+    text-decoration: underline;
+    text-align: center;
+    text-shadow: 5px 5px 5px black;
+}
+
+.items{
+    /* border: 1px solid red; */
+    width: 110px;
+    margin-left: auto;
+    margin-right: auto;
+}
